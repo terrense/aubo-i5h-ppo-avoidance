@@ -1,5 +1,7 @@
 # RESULTS — every number in one place, with its source
 
+> **Archived CR10A evidence.** The current i5H measurements are indexed in the [i5H experiment logs](../i5h/logs/phase-4-i5h.md) and [i5H research draft](../paper/i5h-manuscript.md).
+
 This document is the single source of truth for the project's numbers. Every row says which
 script produced it and which JSON file holds the full result. Nothing here is typed by hand
 from memory: the numbers were copied from the committed reports, and re-running the script

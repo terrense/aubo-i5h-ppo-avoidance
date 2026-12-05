@@ -1,4 +1,8 @@
-# The manuscript (in-repo copy)
+# Manuscripts
+
+The active [AUBO i5H research draft](i5h-manuscript.md) has fresh i5H simulation and stationary interface evidence. The [rebuild checklist](../i5h/logs/full-i5h-simulation-rebuild.md) lists the remaining runs for a paper-scale replication.
+
+## Archived CR10A manuscript and PDF
 
 `manuscript.md` is the **authoritative in-repo copy** of the paper. It is written in Markdown so
 that it lives in git next to the code and the data that produced it, and so that every claim in it

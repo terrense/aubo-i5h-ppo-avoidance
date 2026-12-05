@@ -1,0 +1,259 @@
+{
+  "scene": "i5h_window_v1",
+  "simulation_only": true,
+  "upstream_commit": "cbc94865cfc39563bccce768dcc931120321677c",
+  "mujoco_version": "3.3.7",
+  "dynamics": "i5h_nominal_urdf_with_simulated_servo",
+  "urdf_sha256": "83d1c61c765e66c9247245b9b016be37ac8c63850c72d7a9681dc497d22a4d80",
+  "opening_m": {
+    "y": [
+      -0.13,
+      0.13
+    ],
+    "z": [
+      0.42,
+      0.76
+    ],
+    "x_center": 0.52,
+    "wall_thickness": 0.04
+  },
+  "frame_center_size_m": {
+    "frame_bottom": [
+      [
+        0.52,
+        0.0,
+        0.21
+      ],
+      [
+        0.04,
+        1.1,
+        0.42
+      ]
+    ],
+    "frame_top": [
+      [
+        0.52,
+        0.0,
+        0.8300000000000001
+      ],
+      [
+        0.04,
+        1.1,
+        0.14
+      ]
+    ],
+    "frame_left": [
+      [
+        0.52,
+        -0.34,
+        0.59
+      ],
+      [
+        0.04,
+        0.42000000000000004,
+        0.34
+      ]
+    ],
+    "frame_right": [
+      [
+        0.52,
+        0.34,
+        0.59
+      ],
+      [
+        0.04,
+        0.42000000000000004,
+        0.34
+      ]
+    ]
+  },
+  "start_rad": [
+    0.23,
+    -0.1329326436,
+    2.3373223221,
+    0.5601311677,
+    1.6513752833,
+    0.2232382584
+  ],
+  "goal_rad": [
+    0.23,
+    -0.1329326436,
+    1.3373223221,
+    0.5601311677,
+    1.6513752833,
+    0.2232382584
+  ],
+  "observation_fields": 22,
+  "point_cloud_padding_m": 0.019820508075688772,
+  "geometry_check": {
+    "direct": {
+      "samples": 101,
+      "mesh_contact_pose_count": 62,
+      "min_mesh_contact_m": -0.07199991296608821,
+      "min_point_clearance_m": -0.03982039321326833,
+      "tcp_reaches_both_sides": true,
+      "tcp_samples_inside_aperture": []
+    },
+    "window": {
+      "samples": 118,
+      "mesh_contact_pose_count": 0,
+      "min_mesh_contact_m": null,
+      "min_point_clearance_m": 0.01776128014405823,
+      "tcp_reaches_both_sides": true,
+      "tcp_samples_inside_aperture": [
+        [
+          0.5029813538667098,
+          0.0007545410501991964,
+          0.5471844039549428
+        ],
+        [
+          0.5065439331998753,
+          0.0015886953539103708,
+          0.547795667579803
+        ],
+        [
+          0.5101077070594533,
+          0.0024231293480521804,
+          0.5483737879083168
+        ],
+        [
+          0.5136723845411082,
+          0.003257774919305477,
+          0.5489187518362871
+        ],
+        [
+          0.5172376746399957,
+          0.004092563930817375,
+          0.5494305489539494
+        ],
+        [
+          0.5208032862744186,
+          0.004927428227740668,
+          0.5499091715467929
+        ],
+        [
+          0.5243689283094934,
+          0.005762299642774776,
+          0.5503546145961671
+        ],
+        [
+          0.5279343095808168,
+          0.006597110001707457,
+          0.5507668757796653
+        ],
+        [
+          0.5314991389181386,
+          0.007431791128957019,
+          0.5511459554712919
+        ],
+        [
+          0.5350631251690313,
+          0.008266274853115419,
+          0.5514918567414074
+        ],
+        [
+          0.5386259772225618,
+          0.009100493012489896,
+          0.5518045853564594
+        ]
+      ]
+    }
+  },
+  "seeds": [
+    1000
+  ],
+  "results": {
+    "dls": {
+      "episodes": 1,
+      "success_rate": 0.0,
+      "final_dist_m_median": 0.3795621566898682,
+      "time_to_reach_s_median": null,
+      "path_m_median": 0.11269015370817578,
+      "limit_hit_episodes": 0,
+      "collision_rate": 1.0,
+      "per_episode": [
+        {
+          "success": false,
+          "final_dist_m": 0.3795621566898682,
+          "path_m": 0.11269015370817578,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": true,
+          "min_clearance_m": -0.0027849248002305947
+        }
+      ]
+    },
+    "apf": {
+      "episodes": 1,
+      "success_rate": 0.0,
+      "final_dist_m_median": 0.04571941963228526,
+      "time_to_reach_s_median": null,
+      "path_m_median": 1.071004396936951,
+      "limit_hit_episodes": 0,
+      "collision_rate": 0.0,
+      "per_episode": [
+        {
+          "success": false,
+          "final_dist_m": 0.04571941963228526,
+          "path_m": 1.071004396936951,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.03488525956934352
+        }
+      ]
+    },
+    "witness_with_known_waypoints": {
+      "episodes": 1,
+      "success_rate": 1.0,
+      "final_dist_m_median": 5.76072472684491e-08,
+      "time_to_reach_s_median": 1.84,
+      "path_m_median": 0.6238555371185736,
+      "limit_hit_episodes": 0,
+      "collision_rate": 0.0,
+      "per_episode": [
+        {
+          "success": true,
+          "final_dist_m": 5.76072472684491e-08,
+          "path_m": 0.6238555371185736,
+          "time_to_reach_s": 1.84,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.008610356574670495
+        }
+      ]
+    },
+    "rrt_connect": {
+      "episodes": 1,
+      "success_rate": 1.0,
+      "final_dist_m_median": 3.3845846927413166e-07,
+      "time_to_reach_s_median": 2.42,
+      "path_m_median": 0.5730344130274755,
+      "limit_hit_episodes": 0,
+      "collision_rate": 0.0,
+      "per_episode": [
+        {
+          "success": true,
+          "final_dist_m": 3.3845846927413166e-07,
+          "path_m": 0.5730344130274755,
+          "time_to_reach_s": 2.42,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.014532660628579528
+        }
+      ],
+      "plan_success_rate": 1.0,
+      "plan_time_s_median": 0.36,
+      "plans": [
+        {
+          "solved": true,
+          "plan_s": 0.36,
+          "checks": 423,
+          "waypoints": 3
+        }
+      ],
+      "max_checks": 4000,
+      "margin_m": 0.005
+    }
+  }
+}

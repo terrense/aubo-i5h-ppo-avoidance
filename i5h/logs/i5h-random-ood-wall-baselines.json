@@ -1,0 +1,1468 @@
+{
+  "simulation_only": true,
+  "upstream_reference_commit": "cbc94865cfc39563bccce768dcc931120321677c",
+  "dynamics": "i5h_nominal_urdf_with_simulated_servo",
+  "policy_period_s": 0.02,
+  "success_radius_m": 0.02,
+  "sampling_contract": {
+    "pairing": "每对共用墙 x/y、六维起点和目标，以及随机尺寸的分位数，仅更换宽高区间",
+    "center_x_m": [
+      0.43,
+      0.49
+    ],
+    "center_y_m": [
+      -0.035,
+      0.035
+    ],
+    "thickness_m": 0.04,
+    "train_size_m": {
+      "height_m": [
+        0.32,
+        0.41
+      ],
+      "width_m": [
+        0.2,
+        0.28
+      ]
+    },
+    "ood_size_m": {
+      "height_m": [
+        0.425,
+        0.485
+      ],
+      "width_m": [
+        0.285,
+        0.335
+      ]
+    },
+    "joint_noise_deg_per_axis": 2.0,
+    "endpoint_min_conservative_clearance_m": 0.02,
+    "detour_min_conservative_clearance_m": 0.02,
+    "max_draws_per_pair": 200,
+    "max_path_joint_increment_rad": 0.01,
+    "train_wrist_segment_must_intersect_wall": true
+  },
+  "policy_contact_metric": "保守包络触墙，含 1 ms 仿真子步；与场景验收的官方网格接触分开记录",
+  "known_waypoint_witness_uses_goal_joint_angles": true,
+  "episode_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "pairs": [
+    {
+      "seed": 1000,
+      "draws": 1,
+      "rejections": {},
+      "start_rad": [
+        -0.42156973672719933,
+        -0.14818363787669145,
+        1.9550326354492527,
+        0.5637385382372604,
+        1.6767678744331977,
+        0.24455726119574317
+      ],
+      "goal_rad": [
+        0.7324330979396898,
+        -0.15458468083933244,
+        1.9711115879764969,
+        0.5719992087592838,
+        1.6360431124568706,
+        0.20256750266601486
+      ],
+      "pair_certificate": {
+        "ood_endpoint_clearances_m": [
+          0.054677944928858246,
+          0.04931326696988626
+        ],
+        "train_direct_sweep": {
+          "samples": 117,
+          "minimum_clearance_m": -0.08221003220938444
+        },
+        "ood_detour": {
+          "samples": 279,
+          "minimum_clearance_m": 0.024748417938428552
+        }
+      },
+      "scenes": {
+        "wall_rand": {
+          "wall_center_xyz_m": [
+            0.4612831442785038,
+            0.007268929290443073,
+            0.18119238087950143
+          ],
+          "wall_full_size_xyz_m": [
+            0.21625983540357435,
+            0.04,
+            0.36238476175900286
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 117,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 279,
+              "minimum_clearance_m": 0.05179454953555955
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 69,
+              "minimum_contact_distance_m": -0.07503750973008322
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        },
+        "wall_ood": {
+          "wall_center_xyz_m": [
+            0.4612831442785038,
+            0.007268929290443073,
+            0.22662825391966762
+          ],
+          "wall_full_size_xyz_m": [
+            0.29516239712723397,
+            0.04,
+            0.45325650783933524
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 117,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 279,
+              "minimum_clearance_m": 0.024748417938428552
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 71,
+              "minimum_contact_distance_m": -0.08194734222942661
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1001,
+      "draws": 6,
+      "rejections": {
+        "ood_endpoint_clearance": 3,
+        "ood_detour_clearance": 2
+      },
+      "start_rad": [
+        -0.42786391414050284,
+        -0.11654709854605622,
+        1.95046364353242,
+        0.5807161601252849,
+        1.6183281714478845,
+        0.20687040238546636
+      ],
+      "goal_rad": [
+        0.7708497892260848,
+        -0.16683040412786834,
+        1.9260151560435597,
+        0.5634580162500911,
+        1.6310888743395309,
+        0.19272800421974826
+      ],
+      "pair_certificate": {
+        "ood_endpoint_clearances_m": [
+          0.07599611926845914,
+          0.05922193033587733
+        ],
+        "train_direct_sweep": {
+          "samples": 121,
+          "minimum_clearance_m": -0.08221003220938444
+        },
+        "ood_detour": {
+          "samples": 283,
+          "minimum_clearance_m": 0.04028125098311236
+        }
+      },
+      "scenes": {
+        "wall_rand": {
+          "wall_center_xyz_m": [
+            0.4879525075264335,
+            0.01946887561645865,
+            0.18252284056160203
+          ],
+          "wall_full_size_xyz_m": [
+            0.23378395980501887,
+            0.039999999999999994,
+            0.36504568112320407
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 121,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 283,
+              "minimum_clearance_m": 0.06633143790440778
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 67,
+              "minimum_contact_distance_m": -0.06752480892832737
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        },
+        "wall_ood": {
+          "wall_center_xyz_m": [
+            0.4879525075264335,
+            0.01946887561645865,
+            0.22751522704106802
+          ],
+          "wall_full_size_xyz_m": [
+            0.3061149748781368,
+            0.039999999999999994,
+            0.45503045408213605
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 121,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 283,
+              "minimum_clearance_m": 0.04028125098311236
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 69,
+              "minimum_contact_distance_m": -0.08411330284711604
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1002,
+      "draws": 1,
+      "rejections": {},
+      "start_rad": [
+        0.7538323611265008,
+        -0.15476891852241392,
+        1.9107690489482645,
+        0.5838920678903736,
+        1.644582465863073,
+        0.25317773782712555
+      ],
+      "goal_rad": [
+        -0.4106176615161373,
+        -0.14229083798476252,
+        1.9715135098608005,
+        0.5449870547214086,
+        1.6187076646941865,
+        0.18852893401541532
+      ],
+      "pair_certificate": {
+        "ood_endpoint_clearances_m": [
+          0.05324670317351961,
+          0.03046868303533945
+        ],
+        "train_direct_sweep": {
+          "samples": 118,
+          "minimum_clearance_m": -0.08221003220938444
+        },
+        "ood_detour": {
+          "samples": 280,
+          "minimum_clearance_m": 0.028573814853800172
+        }
+      },
+      "scenes": {
+        "wall_rand": {
+          "wall_center_xyz_m": [
+            0.45284926956898697,
+            -0.009996746363033715,
+            0.1936425542680686
+          ],
+          "wall_full_size_xyz_m": [
+            0.2311593535283929,
+            0.04,
+            0.3872851085361372
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 118,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 280,
+              "minimum_clearance_m": 0.04407558399918329
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 69,
+              "minimum_contact_distance_m": -0.07999742112875631
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        },
+        "wall_ood": {
+          "wall_center_xyz_m": [
+            0.45284926956898697,
+            -0.009996746363033715,
+            0.23492836951204574
+          ],
+          "wall_full_size_xyz_m": [
+            0.3044745959552455,
+            0.04,
+            0.4698567390240915
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 118,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 280,
+              "minimum_clearance_m": 0.028573814853800172
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 71,
+              "minimum_contact_distance_m": -0.07999742112875631
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1003,
+      "draws": 3,
+      "rejections": {
+        "ood_endpoint_clearance": 1,
+        "ood_detour_clearance": 1
+      },
+      "start_rad": [
+        -0.39041689394934365,
+        -0.14631192618367964,
+        1.9238527936316023,
+        0.5482359951234075,
+        1.6577791749068445,
+        0.20149436206387106
+      ],
+      "goal_rad": [
+        0.7835668508883493,
+        -0.1362647075888608,
+        1.9057465976257975,
+        0.5778747946287128,
+        1.6827117584587263,
+        0.253665287372815
+      ],
+      "pair_certificate": {
+        "ood_endpoint_clearances_m": [
+          0.024843612933553208,
+          0.09206489090250743
+        ],
+        "train_direct_sweep": {
+          "samples": 119,
+          "minimum_clearance_m": -0.08221003220938444
+        },
+        "ood_detour": {
+          "samples": 281,
+          "minimum_clearance_m": 0.023543986742014897
+        }
+      },
+      "scenes": {
+        "wall_rand": {
+          "wall_center_xyz_m": [
+            0.48587179475588604,
+            -0.02478189667753374,
+            0.18667703515445436
+          ],
+          "wall_full_size_xyz_m": [
+            0.2147906070549363,
+            0.04,
+            0.3733540703089087
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 119,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 281,
+              "minimum_clearance_m": 0.0392286433192259
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 66,
+              "minimum_contact_distance_m": -0.0660743314752484
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        },
+        "wall_ood": {
+          "wall_center_xyz_m": [
+            0.48587179475588615,
+            -0.02478189667753374,
+            0.23028469010296956
+          ],
+          "wall_full_size_xyz_m": [
+            0.29424412940933525,
+            0.04,
+            0.4605693802059391
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 119,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 281,
+              "minimum_clearance_m": 0.023543986742014897
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 69,
+              "minimum_contact_distance_m": -0.07999951449127907
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1004,
+      "draws": 3,
+      "rejections": {
+        "ood_endpoint_clearance": 1,
+        "ood_detour_clearance": 1
+      },
+      "start_rad": [
+        -0.42812098015989253,
+        -0.13090110283427586,
+        1.9255221917486913,
+        0.56196782738652,
+        1.6582520701651375,
+        0.22157696149742698
+      ],
+      "goal_rad": [
+        0.7698731155728465,
+        -0.1269185128579653,
+        1.9424664253011124,
+        0.5732551785573224,
+        1.669810022121196,
+        0.2160940659585201
+      ],
+      "pair_certificate": {
+        "ood_endpoint_clearances_m": [
+          0.03307550988434538,
+          0.05230521002050588
+        ],
+        "train_direct_sweep": {
+          "samples": 121,
+          "minimum_clearance_m": -0.07431715299367235
+        },
+        "ood_detour": {
+          "samples": 283,
+          "minimum_clearance_m": 0.026065350284217484
+        }
+      },
+      "scenes": {
+        "wall_rand": {
+          "wall_center_xyz_m": [
+            0.45018734721610154,
+            -0.00611530723250777,
+            0.1614575739321655
+          ],
+          "wall_full_size_xyz_m": [
+            0.26927935379398504,
+            0.04,
+            0.322915147864331
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 121,
+              "minimum_clearance_m": -0.07431715299367235
+            },
+            "detour": {
+              "samples": 283,
+              "minimum_clearance_m": 0.06070527821635219
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 67,
+              "minimum_contact_distance_m": -0.057436126423098484
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        },
+        "wall_ood": {
+          "wall_center_xyz_m": [
+            0.45018734721610154,
+            -0.00611530723250777,
+            0.21347171595477699
+          ],
+          "wall_full_size_xyz_m": [
+            0.32829959612124066,
+            0.04,
+            0.42694343190955397
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 121,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 283,
+              "minimum_clearance_m": 0.026065350284217484
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 73,
+              "minimum_contact_distance_m": -0.08013444457824898
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1005,
+      "draws": 4,
+      "rejections": {
+        "ood_detour_clearance": 3
+      },
+      "start_rad": [
+        0.745191882461994,
+        -0.12494462246949618,
+        1.9166820715521884,
+        0.591291387582027,
+        1.68471061673024,
+        0.25609739457433184
+      ],
+      "goal_rad": [
+        -0.41552735270187324,
+        -0.15672155883981068,
+        1.942929989319961,
+        0.5621689740139596,
+        1.6815226879633318,
+        0.23085455064750363
+      ],
+      "pair_certificate": {
+        "ood_endpoint_clearances_m": [
+          0.06395055820072036,
+          0.03667702827828716
+        ],
+        "train_direct_sweep": {
+          "samples": 118,
+          "minimum_clearance_m": -0.08221003220938444
+        },
+        "ood_detour": {
+          "samples": 280,
+          "minimum_clearance_m": 0.022461818934390504
+        }
+      },
+      "scenes": {
+        "wall_rand": {
+          "wall_center_xyz_m": [
+            0.4372551799481189,
+            -0.0018634131142126753,
+            0.16331765526485983
+          ],
+          "wall_full_size_xyz_m": [
+            0.20308441860117532,
+            0.04,
+            0.32663531052971967
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 118,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 280,
+              "minimum_clearance_m": 0.059755332494226626
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 68,
+              "minimum_contact_distance_m": -0.05889848851527496
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        },
+        "wall_ood": {
+          "wall_center_xyz_m": [
+            0.4372551799481189,
+            -0.0018634131142126753,
+            0.21471177017657322
+          ],
+          "wall_full_size_xyz_m": [
+            0.2869277616257346,
+            0.04,
+            0.42942354035314645
+          ],
+          "capsule_path_clearance": {
+            "direct": {
+              "samples": 118,
+              "minimum_clearance_m": -0.08221003220938444
+            },
+            "detour": {
+              "samples": 280,
+              "minimum_clearance_m": 0.022461818934390504
+            }
+          },
+          "official_mesh_wall_contacts": {
+            "direct": {
+              "poses_with_wall_contacts": 72,
+              "minimum_contact_distance_m": -0.08102029393491073
+            },
+            "detour": {
+              "poses_with_wall_contacts": 0,
+              "minimum_contact_distance_m": null
+            }
+          }
+        }
+      }
+    }
+  ],
+  "results": {
+    "wall_rand": {
+      "observation_dim": 28,
+      "dls": {
+        "episodes": 6,
+        "success_rate": 0.0,
+        "final_dist_m_median": 0.44003231459550757,
+        "time_to_reach_s_median": null,
+        "path_m_median": 0.1194654639747704,
+        "limit_hit_episodes": 0,
+        "collision_rate": 1.0,
+        "per_episode": [
+          {
+            "success": false,
+            "final_dist_m": 0.4325265566840067,
+            "path_m": 0.11085408447288184,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.005211939350865155
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4475333045828124,
+            "path_m": 0.12896490926271995,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.002062523269551836
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4224011317604907,
+            "path_m": 0.14266220790230827,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.0011704186204716527
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.5067528087341919,
+            "path_m": 0.06386867860003947,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.005618302235583461
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.47728349952416005,
+            "path_m": 0.09363350455424717,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.00010496235388757214
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.43253132460820276,
+            "path_m": 0.12807684347665896,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.0003368508816054272
+          }
+        ]
+      },
+      "apf": {
+        "episodes": 6,
+        "success_rate": 0.16666666666666666,
+        "final_dist_m_median": 0.18968666820337382,
+        "time_to_reach_s_median": 4.66,
+        "path_m_median": 0.727675940671453,
+        "limit_hit_episodes": 0,
+        "collision_rate": 0.0,
+        "per_episode": [
+          {
+            "success": false,
+            "final_dist_m": 0.35783661105703657,
+            "path_m": 0.5686845258521662,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.07038910304048063
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.32496612212772835,
+            "path_m": 0.5606327274324594,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.08622753155081327
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.472986765385712,
+            "path_m": 0.2467921323982146,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.08307405028855051
+          },
+          {
+            "success": true,
+            "final_dist_m": 0.00036086424980320017,
+            "path_m": 0.8866673554907397,
+            "time_to_reach_s": 4.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.03944412352381821
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.03628601295833893,
+            "path_m": 1.0601529157861846,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.06070527821635219
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.0544072142790193,
+            "path_m": 1.0725650591585227,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.06974469488817615
+          }
+        ]
+      },
+      "known_waypoint_witness": {
+        "episodes": 6,
+        "success_rate": 1.0,
+        "final_dist_m_median": 1.3302202600588604e-05,
+        "time_to_reach_s_median": 3.62,
+        "path_m_median": 1.1137996467335247,
+        "limit_hit_episodes": 0,
+        "collision_rate": 0.0,
+        "per_episode": [
+          {
+            "success": true,
+            "final_dist_m": 1.209834446784487e-05,
+            "path_m": 1.0913380424834331,
+            "time_to_reach_s": 3.58,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.048538051816505015
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.5113800323167892e-05,
+            "path_m": 1.1244168193510857,
+            "time_to_reach_s": 3.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.06344532655340836
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.2660132602457148e-05,
+            "path_m": 1.1191599447427893,
+            "time_to_reach_s": 3.6,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.040148504748798275
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.3514912236966098e-05,
+            "path_m": 1.1159980286175555,
+            "time_to_reach_s": 3.62,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.03850460639969222
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.4866988126853808e-05,
+            "path_m": 1.1102766891647338,
+            "time_to_reach_s": 3.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.060535140451013214
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.3089492964211111e-05,
+            "path_m": 1.111601264849494,
+            "time_to_reach_s": 3.62,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.05975588906539617
+          }
+        ]
+      }
+    },
+    "wall_rand_blind": {
+      "observation_dim": 22,
+      "dls": {
+        "episodes": 6,
+        "success_rate": 0.0,
+        "final_dist_m_median": 0.44003231459550757,
+        "time_to_reach_s_median": null,
+        "path_m_median": 0.1194654639747704,
+        "limit_hit_episodes": 0,
+        "collision_rate": 1.0,
+        "per_episode": [
+          {
+            "success": false,
+            "final_dist_m": 0.4325265566840067,
+            "path_m": 0.11085408447288184,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.005211939350865155
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4475333045828124,
+            "path_m": 0.12896490926271995,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.002062523269551836
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4224011317604907,
+            "path_m": 0.14266220790230827,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.0011704186204716527
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.5067528087341919,
+            "path_m": 0.06386867860003947,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.005618302235583461
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.47728349952416005,
+            "path_m": 0.09363350455424717,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.00010496235388757214
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.43253132460820276,
+            "path_m": 0.12807684347665896,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.0003368508816054272
+          }
+        ]
+      },
+      "apf": {
+        "episodes": 6,
+        "success_rate": 0.16666666666666666,
+        "final_dist_m_median": 0.18968666820337382,
+        "time_to_reach_s_median": 4.66,
+        "path_m_median": 0.727675940671453,
+        "limit_hit_episodes": 0,
+        "collision_rate": 0.0,
+        "per_episode": [
+          {
+            "success": false,
+            "final_dist_m": 0.35783661105703657,
+            "path_m": 0.5686845258521662,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.07038910304048063
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.32496612212772835,
+            "path_m": 0.5606327274324594,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.08622753155081327
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.472986765385712,
+            "path_m": 0.2467921323982146,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.08307405028855051
+          },
+          {
+            "success": true,
+            "final_dist_m": 0.00036086424980320017,
+            "path_m": 0.8866673554907397,
+            "time_to_reach_s": 4.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.03944412352381821
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.03628601295833893,
+            "path_m": 1.0601529157861846,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.06070527821635219
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.0544072142790193,
+            "path_m": 1.0725650591585227,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.06974469488817615
+          }
+        ]
+      },
+      "known_waypoint_witness": {
+        "episodes": 6,
+        "success_rate": 1.0,
+        "final_dist_m_median": 1.3302202600588604e-05,
+        "time_to_reach_s_median": 3.62,
+        "path_m_median": 1.1137996467335247,
+        "limit_hit_episodes": 0,
+        "collision_rate": 0.0,
+        "per_episode": [
+          {
+            "success": true,
+            "final_dist_m": 1.209834446784487e-05,
+            "path_m": 1.0913380424834331,
+            "time_to_reach_s": 3.58,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.048538051816505015
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.5113800323167892e-05,
+            "path_m": 1.1244168193510857,
+            "time_to_reach_s": 3.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.06344532655340836
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.2660132602457148e-05,
+            "path_m": 1.1191599447427893,
+            "time_to_reach_s": 3.6,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.040148504748798275
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.3514912236966098e-05,
+            "path_m": 1.1159980286175555,
+            "time_to_reach_s": 3.62,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.03850460639969222
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.4866988126853808e-05,
+            "path_m": 1.1102766891647338,
+            "time_to_reach_s": 3.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.060535140451013214
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.3089492964211111e-05,
+            "path_m": 1.111601264849494,
+            "time_to_reach_s": 3.62,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.05975588906539617
+          }
+        ]
+      }
+    },
+    "wall_ood": {
+      "observation_dim": 28,
+      "dls": {
+        "episodes": 6,
+        "success_rate": 0.0,
+        "final_dist_m_median": 0.46171620879703834,
+        "time_to_reach_s_median": null,
+        "path_m_median": 0.09294244683074507,
+        "limit_hit_episodes": 0,
+        "collision_rate": 1.0,
+        "per_episode": [
+          {
+            "success": false,
+            "final_dist_m": 0.45135849343762213,
+            "path_m": 0.09202188698752987,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.00018193359895500583
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4566907598696509,
+            "path_m": 0.11980739843296623,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.001348157100767397
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4450631800374499,
+            "path_m": 0.11999809038628287,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.006063695638374417
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.5283126612508455,
+            "path_m": 0.042301672496468906,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.0017995160540203448
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.5068683532465389,
+            "path_m": 0.06404823589636949,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.0005155159384233055
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.46674165772442583,
+            "path_m": 0.09386300667396025,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.004384396161668955
+          }
+        ]
+      },
+      "apf": {
+        "episodes": 6,
+        "success_rate": 0.0,
+        "final_dist_m_median": 0.4457816318324146,
+        "time_to_reach_s_median": null,
+        "path_m_median": 0.7127734702869288,
+        "limit_hit_episodes": 0,
+        "collision_rate": 0.0,
+        "per_episode": [
+          {
+            "success": false,
+            "final_dist_m": 0.3888337026125815,
+            "path_m": 0.6247360340397256,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.054677944928858246
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.39444816248319126,
+            "path_m": 0.5844508929396484,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.07599611926845914
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.46098449921709966,
+            "path_m": 2.288678507520758,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.05324670317351961
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4364489411816295,
+            "path_m": 0.6974256162590359,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.024843612933553208
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4551143224831996,
+            "path_m": 0.7281213243148217,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.03307550988434538
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.48327032350843124,
+            "path_m": 3.055753934271781,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.06395055820072036
+          }
+        ]
+      },
+      "known_waypoint_witness": {
+        "episodes": 6,
+        "success_rate": 1.0,
+        "final_dist_m_median": 1.3302202600588604e-05,
+        "time_to_reach_s_median": 3.62,
+        "path_m_median": 1.1137996467335247,
+        "limit_hit_episodes": 0,
+        "collision_rate": 0.0,
+        "per_episode": [
+          {
+            "success": true,
+            "final_dist_m": 1.209834446784487e-05,
+            "path_m": 1.0913380424834331,
+            "time_to_reach_s": 3.58,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.0170250866444477
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.5113800323167892e-05,
+            "path_m": 1.1244168193510857,
+            "time_to_reach_s": 3.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.03314572604753227
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.2660132602457148e-05,
+            "path_m": 1.1191599447427893,
+            "time_to_reach_s": 3.6,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.019037072250288042
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.3514912236966098e-05,
+            "path_m": 1.1159980286175555,
+            "time_to_reach_s": 3.62,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.02357004683296625
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.4866988126853808e-05,
+            "path_m": 1.1102766891647338,
+            "time_to_reach_s": 3.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.020262140965304723
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.3089492964211111e-05,
+            "path_m": 1.111601264849494,
+            "time_to_reach_s": 3.62,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.022425248309611248
+          }
+        ]
+      }
+    },
+    "wall_ood_blind": {
+      "observation_dim": 22,
+      "dls": {
+        "episodes": 6,
+        "success_rate": 0.0,
+        "final_dist_m_median": 0.46171620879703834,
+        "time_to_reach_s_median": null,
+        "path_m_median": 0.09294244683074507,
+        "limit_hit_episodes": 0,
+        "collision_rate": 1.0,
+        "per_episode": [
+          {
+            "success": false,
+            "final_dist_m": 0.45135849343762213,
+            "path_m": 0.09202188698752987,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.00018193359895500583
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4566907598696509,
+            "path_m": 0.11980739843296623,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.001348157100767397
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4450631800374499,
+            "path_m": 0.11999809038628287,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.006063695638374417
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.5283126612508455,
+            "path_m": 0.042301672496468906,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.0017995160540203448
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.5068683532465389,
+            "path_m": 0.06404823589636949,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.0005155159384233055
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.46674165772442583,
+            "path_m": 0.09386300667396025,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": true,
+            "min_clearance_m": -0.004384396161668955
+          }
+        ]
+      },
+      "apf": {
+        "episodes": 6,
+        "success_rate": 0.0,
+        "final_dist_m_median": 0.4457816318324146,
+        "time_to_reach_s_median": null,
+        "path_m_median": 0.7127734702869288,
+        "limit_hit_episodes": 0,
+        "collision_rate": 0.0,
+        "per_episode": [
+          {
+            "success": false,
+            "final_dist_m": 0.3888337026125815,
+            "path_m": 0.6247360340397256,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.054677944928858246
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.39444816248319126,
+            "path_m": 0.5844508929396484,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.07599611926845914
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.46098449921709966,
+            "path_m": 2.288678507520758,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.05324670317351961
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4364489411816295,
+            "path_m": 0.6974256162590359,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.024843612933553208
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.4551143224831996,
+            "path_m": 0.7281213243148217,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.03307550988434538
+          },
+          {
+            "success": false,
+            "final_dist_m": 0.48327032350843124,
+            "path_m": 3.055753934271781,
+            "time_to_reach_s": null,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.06395055820072036
+          }
+        ]
+      },
+      "known_waypoint_witness": {
+        "episodes": 6,
+        "success_rate": 1.0,
+        "final_dist_m_median": 1.3302202600588604e-05,
+        "time_to_reach_s_median": 3.62,
+        "path_m_median": 1.1137996467335247,
+        "limit_hit_episodes": 0,
+        "collision_rate": 0.0,
+        "per_episode": [
+          {
+            "success": true,
+            "final_dist_m": 1.209834446784487e-05,
+            "path_m": 1.0913380424834331,
+            "time_to_reach_s": 3.58,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.0170250866444477
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.5113800323167892e-05,
+            "path_m": 1.1244168193510857,
+            "time_to_reach_s": 3.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.03314572604753227
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.2660132602457148e-05,
+            "path_m": 1.1191599447427893,
+            "time_to_reach_s": 3.6,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.019037072250288042
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.3514912236966098e-05,
+            "path_m": 1.1159980286175555,
+            "time_to_reach_s": 3.62,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.02357004683296625
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.4866988126853808e-05,
+            "path_m": 1.1102766891647338,
+            "time_to_reach_s": 3.66,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.020262140965304723
+          },
+          {
+            "success": true,
+            "final_dist_m": 1.3089492964211111e-05,
+            "path_m": 1.111601264849494,
+            "time_to_reach_s": 3.62,
+            "limit_hit_steps": 0,
+            "collision": false,
+            "min_clearance_m": 0.022425248309611248
+          }
+        ]
+      }
+    }
+  }
+}

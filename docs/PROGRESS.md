@@ -1,5 +1,18 @@
 # PROGRESS
 
+## 2026-12-05 · AUBO i5H simulation, read-only ROS 2, and camera integration
+
+- Matched the physical controller's stationary joint angles with the pendant. Recorded 80 ROS 2 messages, then read back and compared both the bag and JSONL. A separate stationary burst captured 20 joint/TCP pairs. [ROS interface log](../i5h/logs/2026-12-05-i5h-ros2-002/verification.json) · [Stationary reference](../i5h/logs/2026-12-05-i5h-stationary-reference.json)
+- Loaded the pinned manufacturer model with seven collision meshes. Ran i5H reaching, fixed wall, paired random/OOD walls and a window passage. Re-recorded a successful fixed-wall waypoint trajectory and plotted wrist error and conservative clearance. [MuJoCo](M4_MUJOCO.md)
+- Executed the same time-parameterized reference at three simulated servo bandwidths. At 4, 8 and 16 Hz, wrist tracking RMS was 2.04, 0.50 and 0.12 mm in the nominal model. [Tracking traces](../i5h/logs/i5h-m4-tracking-smoke.json)
+- Saved and reloaded fixed-wall and paired random/OOD PPO pilots. The current short runs did not reach the goals. Retained their per-episode metrics and collision rates in the experiment logs. [Training log index](../i5h/logs/phase-4-i5h.md)
+- Rendered an i5H waypoint episode at 50 Hz. Read back 300 LeRobot RGB/state/action frames and checked one-camera SmolVLA preprocessing. The fixed D435i passed physical USB streaming. The wrist D435 mount, load measurement and calibration have a written protocol. [Dataset audit](../i5h/logs/i5h-sim-vla-dataset.json) · [Wrist installation](I5H_WRIST_D435.md)
+- Started [the i5H manuscript draft](../paper/i5h-manuscript.md). The [rebuild checklist](../i5h/logs/full-i5h-simulation-rebuild.md) tracks the remaining paper-scale experiments.
+
+## Archived CR10A sessions
+
+The entries below are records from the original CR10A platform.
+
 ## 2026-10-26 — Milestone 1, session 1: offline pipeline + read-only live path (no hardware)
 
 ### Step 0 — 环境调查（实测结果）

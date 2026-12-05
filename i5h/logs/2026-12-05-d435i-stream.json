@@ -1,0 +1,29 @@
+{
+  "mode": "stream",
+  "sdk_version": "2.56.5.9235",
+  "d435i_count": 1,
+  "device": {
+    "model": "Intel RealSense D435I",
+    "usb": "3.2",
+    "firmware": "5.17.3.10"
+  },
+  "depth_profile": {
+    "width": 640,
+    "height": 480,
+    "nominal_fps": 30
+  },
+  "rgb_profile": {
+    "width": 640,
+    "height": 480,
+    "nominal_fps": 30
+  },
+  "rgb_depth_pairs": 20,
+  "observed_pairs_per_second": 31.99,
+  "depth_sample": {
+    "median_m": 0.801,
+    "valid_pixels": 6,
+    "sampled_pixels": 25
+  },
+  "status": "stream_pass",
+  "checked_at": "2026-12-05T13:16:36+08:00"
+}

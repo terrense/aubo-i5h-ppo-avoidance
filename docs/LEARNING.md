@@ -1,5 +1,7 @@
 # Learning (M5): reach and reach-around-the-wall on the CR10A MuJoCo plant (SIMULATION ONLY)
 
+> **Archived CR10A training protocol.** The active [i5H run index](../i5h/logs/phase-4-i5h.md) links the regenerated i5H checkpoints' evaluation reports and the [i5H training entry point](../i5h/train_i5h_ppo.py).
+
 Code: `learning/ex_learning/` (envs, baselines, PPO, viewer). Tests: `learning/tests/` (10, part of `scripts/test.sh`).
 Rule followed: **classical baseline first**, then RL. The same evaluation protocol is used for every policy: 50 episodes, seeds 1000–1049, deterministic policy.
 

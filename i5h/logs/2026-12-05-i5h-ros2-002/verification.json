@@ -1,0 +1,47 @@
+{
+  "source": "aubo_i5h_physical",
+  "topic": "/aubo/i5h/joint_states",
+  "bag_and_jsonl_per_message_match": true,
+  "verified_samples": 80,
+  "metrics": {
+    "topic": "/aubo/i5h/joint_states",
+    "joint_names": [
+      "shoulder_joint",
+      "upperArm_joint",
+      "foreArm_joint",
+      "wrist1_joint",
+      "wrist2_joint",
+      "wrist3_joint"
+    ],
+    "samples": 80,
+    "observed_hz": 10.0,
+    "observed_span_s": 7.900751,
+    "max_gap_ms": 139.215,
+    "joint_position_span_deg": [
+      6.5e-05,
+      6.5e-05,
+      6.5e-05,
+      0.0,
+      7.7e-05,
+      0.0
+    ],
+    "rejected": {},
+    "publishers_max": 1
+  },
+  "first_position_rad": [
+    0.17912768890509886,
+    -0.13293264356260917,
+    1.937322322070821,
+    0.560131167669407,
+    1.6513752833180473,
+    0.22323825841177472
+  ],
+  "last_position_rad": [
+    0.17912768890509886,
+    -0.13293264356260917,
+    1.937322322070821,
+    0.560131167669407,
+    1.6513752833180473,
+    0.22323825841177472
+  ]
+}

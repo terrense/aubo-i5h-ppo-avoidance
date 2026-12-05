@@ -1,0 +1,127 @@
+{
+  "episodes": 6,
+  "success_rate": 0.0,
+  "final_dist_m_median": 0.5911365748970242,
+  "time_to_reach_s_median": null,
+  "path_m_median": 1.4444671385234833,
+  "limit_hit_episodes": 0,
+  "collision_rate": 0.3333333333333333,
+  "per_episode": [
+    {
+      "success": false,
+      "final_dist_m": 0.5462658440316371,
+      "path_m": 0.3015399570749589,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": true,
+      "min_clearance_m": -0.00028225301951093074
+    },
+    {
+      "success": false,
+      "final_dist_m": 0.5462658440316371,
+      "path_m": 0.3015399570749589,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": true,
+      "min_clearance_m": -0.00028225301951093074
+    },
+    {
+      "success": false,
+      "final_dist_m": 0.5911365748970242,
+      "path_m": 1.4444671385234833,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.05708666243933408
+    },
+    {
+      "success": false,
+      "final_dist_m": 0.5911365748970242,
+      "path_m": 1.4444671385234833,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.05708666243933408
+    },
+    {
+      "success": false,
+      "final_dist_m": 0.5911365748970242,
+      "path_m": 1.4444671385234833,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.05708666243933408
+    },
+    {
+      "success": false,
+      "final_dist_m": 0.5911365748970242,
+      "path_m": 1.4444671385234833,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.05708666243933408
+    }
+  ],
+  "started_at": "2026-12-05T13:35:36+08:00",
+  "scope": "i5h fixed-wall MuJoCo only",
+  "plant": "i5h_nominal_urdf_with_simulated_servo",
+  "upstream_reference_commit": "cbc94865cfc39563bccce768dcc931120321677c",
+  "scene": "i5h_fixed_wall_v1",
+  "wall_center_m": [
+    0.46,
+    0.0,
+    0.19
+  ],
+  "wall_size_m": [
+    0.24,
+    0.04,
+    0.38
+  ],
+  "joint_reset_noise_deg": 0.0,
+  "official_urdf_sha256": "83d1c61c765e66c9247245b9b016be37ac8c63850c72d7a9681dc497d22a4d80",
+  "versions": {
+    "mujoco": "3.3.7",
+    "sb3": "2.4.1",
+    "gymnasium": "1.0.0",
+    "torch": "2.5.1+cpu"
+  },
+  "training_seed": 11,
+  "eval_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "timesteps_requested": 16384,
+  "n_envs": 1,
+  "rollout_steps": 1024,
+  "batch_size": 512,
+  "observation_dim": 22,
+  "action_dim": 6,
+  "control_dt_s": 0.02,
+  "success_radius_m": 0.02,
+  "imitate_detour_epochs": 120,
+  "adapter_sha256": "6193b14d94309549df016bb53626cc5e70be9f14dd131e392400a346e0b85136",
+  "timesteps_trained": 16384,
+  "train_wall_s": 57.752,
+  "checkpoint_readback": true,
+  "ppo_options": {
+    "n_steps": 1024,
+    "batch_size": 512,
+    "n_epochs": 10,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "policy_kwargs": {
+      "net_arch": [
+        256,
+        256
+      ],
+      "log_std_init": -1.6
+    }
+  }
+}

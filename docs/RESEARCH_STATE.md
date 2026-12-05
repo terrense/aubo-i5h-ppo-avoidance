@@ -1,5 +1,7 @@
 # Research state: a self-contained brief for external analysis
 
+> **Archived CR10A evidence.** For current i5H results and outstanding experiments, see the [i5H research draft](../paper/i5h-manuscript.md) and [rebuild checklist](../i5h/logs/full-i5h-simulation-rebuild.md).
+
 > **Purpose of this file.** This is a complete, stand-alone snapshot of the EMBODIED-X
 > project, written so that an external reader (a paper-literate LLM, a colleague, a
 > reviewer) can understand exactly where we are, what we have measured, what failed, and

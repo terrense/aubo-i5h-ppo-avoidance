@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "source": "synthetic_checkerboards_rendered_using_live_d435i_color_intrinsics",
+  "synthetic_truth_translation_mm": 10.0,
+  "synthetic_truth_rotation_deg": 1.0,
+  "no_move": {
+    "board_inner_corners_xy": [
+      8,
+      6
+    ],
+    "board_square_mm": 27.5,
+    "reference_reprojection_rms_px": 0.03419633854305208,
+    "current_reprojection_rms_px": 0.03419633854305208,
+    "camera_translation_difference_mm": 0.0,
+    "camera_rotation_difference_deg": 0.0,
+    "work_distance_m": 1.0,
+    "first_order_point_shift_budget_mm": 0.0,
+    "scope": "mount repeatability against the same fixed chessboard; validate task error with a separate reference"
+  },
+  "moved": {
+    "board_inner_corners_xy": [
+      8,
+      6
+    ],
+    "board_square_mm": 27.5,
+    "reference_reprojection_rms_px": 0.03419633854305208,
+    "current_reprojection_rms_px": 0.031081783666366426,
+    "camera_translation_difference_mm": 10.07647809531622,
+    "camera_rotation_difference_deg": 1.0072798466010502,
+    "work_distance_m": 1.0,
+    "first_order_point_shift_budget_mm": 27.65682790748796,
+    "scope": "mount repeatability against the same fixed chessboard; validate task error with a separate reference"
+  }
+}

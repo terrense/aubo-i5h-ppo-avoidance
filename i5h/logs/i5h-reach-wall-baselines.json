@@ -1,0 +1,341 @@
+{
+  "scene": "i5h_fixed_wall_v1",
+  "upstream_reference_commit": "cbc94865cfc39563bccce768dcc931120321677c",
+  "simulation_only": true,
+  "dynamics": "i5h_nominal_urdf_with_simulated_servo",
+  "physics_timestep_s": 0.001,
+  "mujoco_version": "3.3.7",
+  "official_urdf_sha256": "83d1c61c765e66c9247245b9b016be37ac8c63850c72d7a9681dc497d22a4d80",
+  "joint_order": [
+    "shoulder_joint",
+    "upperArm_joint",
+    "foreArm_joint",
+    "wrist1_joint",
+    "wrist2_joint",
+    "wrist3_joint"
+  ],
+  "sim_torque_limits_nm": [
+    133.0,
+    133.0,
+    133.0,
+    13.5,
+    13.5,
+    13.5
+  ],
+  "policy_period_s": 0.02,
+  "success_radius_m": 0.02,
+  "joint_reset_noise_deg": 0.0,
+  "control_max_joint_speed_rad_s": 1.0,
+  "observation_dim": 22,
+  "action_dim": 6,
+  "displayed_robot_meshes": 7,
+  "wall_center_m": [
+    0.46,
+    0.0,
+    0.19
+  ],
+  "wall_size_m": [
+    0.24,
+    0.04,
+    0.38
+  ],
+  "start_rad": [
+    0.75,
+    -0.1329326436,
+    1.9373223221,
+    0.5601311677,
+    1.6513752833,
+    0.2232382584
+  ],
+  "goal_rad": [
+    -0.4,
+    -0.1329326436,
+    1.9373223221,
+    0.5601311677,
+    1.6513752833,
+    0.2232382584
+  ],
+  "scene_verification": {
+    "endpoints": {
+      "start": {
+        "wrist_xyz_m": [
+          0.4377536668530995,
+          0.2520963517986028,
+          0.2590075847851447
+        ],
+        "capsule_clearance_m": 0.06766926780045014
+      },
+      "goal": {
+        "wrist_xyz_m": [
+          0.40892133450347384,
+          -0.29658756821788296,
+          0.25900758478514474
+        ],
+        "capsule_clearance_m": 0.051362842131574105
+      }
+    },
+    "max_joint_increment_rad": 0.01,
+    "detour_waypoints_rad": [
+      [
+        0.75,
+        -0.1329326436,
+        1.9373223221,
+        0.5601311677,
+        1.6513752833,
+        0.2232382584
+      ],
+      [
+        0.75,
+        0.6670673564,
+        1.9373223221,
+        0.5601311677,
+        1.6513752833,
+        0.2232382584
+      ],
+      [
+        -0.4,
+        0.6670673564,
+        1.9373223221,
+        0.5601311677,
+        1.6513752833,
+        0.2232382584
+      ],
+      [
+        -0.4,
+        -0.1329326436,
+        1.9373223221,
+        0.5601311677,
+        1.6513752833,
+        0.2232382584
+      ]
+    ],
+    "capsule_path_clearance": {
+      "direct": {
+        "samples": 116,
+        "minimum_clearance_m": -0.08221003220938444
+      },
+      "detour": {
+        "samples": 278,
+        "minimum_clearance_m": 0.051336459440014776
+      }
+    },
+    "official_mesh_wall_contacts": {
+      "direct": {
+        "poses_with_wall_contacts": 70,
+        "minimum_contact_distance_m": -0.07604477710743293
+      },
+      "detour": {
+        "poses_with_wall_contacts": 0,
+        "minimum_contact_distance_m": null
+      }
+    }
+  },
+  "closed_loop_detour_witness": {
+    "uses_goal_joint_angles": true,
+    "results": {
+      "episodes": 6,
+      "success_rate": 1.0,
+      "final_dist_m_median": 1.2268152969666031e-05,
+      "time_to_reach_s_median": 3.6,
+      "path_m_median": 1.1060500559384527,
+      "limit_hit_episodes": 0,
+      "collision_rate": 0.0,
+      "per_episode": [
+        {
+          "success": true,
+          "final_dist_m": 1.2379345658521403e-05,
+          "path_m": 1.095261542936466,
+          "time_to_reach_s": 3.6,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.050579034159618674
+        },
+        {
+          "success": true,
+          "final_dist_m": 1.2379345658521403e-05,
+          "path_m": 1.095261542936466,
+          "time_to_reach_s": 3.6,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.050579034159618674
+        },
+        {
+          "success": true,
+          "final_dist_m": 1.2268152969666031e-05,
+          "path_m": 1.1060500559384527,
+          "time_to_reach_s": 3.6,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.049791048565525714
+        },
+        {
+          "success": true,
+          "final_dist_m": 1.2268152969666031e-05,
+          "path_m": 1.1060500559384527,
+          "time_to_reach_s": 3.6,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.049791048565525714
+        },
+        {
+          "success": true,
+          "final_dist_m": 1.2268152969666031e-05,
+          "path_m": 1.1060500559384527,
+          "time_to_reach_s": 3.6,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.049791048565525714
+        },
+        {
+          "success": true,
+          "final_dist_m": 1.2268152969666031e-05,
+          "path_m": 1.1060500559384527,
+          "time_to_reach_s": 3.6,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.049791048565525714
+        }
+      ]
+    }
+  },
+  "episode_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "results": {
+    "dls": {
+      "episodes": 6,
+      "success_rate": 0.0,
+      "final_dist_m_median": 0.424275880961913,
+      "time_to_reach_s_median": null,
+      "path_m_median": 0.12594271383350122,
+      "limit_hit_episodes": 0,
+      "collision_rate": 1.0,
+      "per_episode": [
+        {
+          "success": false,
+          "final_dist_m": 0.4670162567451976,
+          "path_m": 0.08278976171506158,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": true,
+          "min_clearance_m": -0.0017268016415604714
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.4670162567451976,
+          "path_m": 0.08278976171506158,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": true,
+          "min_clearance_m": -0.0017268016415604714
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.424275880961913,
+          "path_m": 0.12594271383350122,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": true,
+          "min_clearance_m": -0.004171729740785529
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.424275880961913,
+          "path_m": 0.12594271383350122,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": true,
+          "min_clearance_m": -0.004171729740785529
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.424275880961913,
+          "path_m": 0.12594271383350122,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": true,
+          "min_clearance_m": -0.004171729740785529
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.424275880961913,
+          "path_m": 0.12594271383350122,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": true,
+          "min_clearance_m": -0.004171729740785529
+        }
+      ]
+    },
+    "apf": {
+      "episodes": 6,
+      "success_rate": 0.0,
+      "final_dist_m_median": 0.47884353161523296,
+      "time_to_reach_s_median": null,
+      "path_m_median": 0.26646789486519756,
+      "limit_hit_episodes": 0,
+      "collision_rate": 0.0,
+      "per_episode": [
+        {
+          "success": false,
+          "final_dist_m": 0.39293209126726564,
+          "path_m": 0.6306244837581862,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.051362842131574105
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.39293209126726564,
+          "path_m": 0.6306244837581862,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.051362842131574105
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.47884353161523296,
+          "path_m": 0.26646789486519756,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.06766926780045014
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.47884353161523296,
+          "path_m": 0.26646789486519756,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.06766926780045014
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.47884353161523296,
+          "path_m": 0.26646789486519756,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.06766926780045014
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.47884353161523296,
+          "path_m": 0.26646789486519756,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": 0.06766926780045014
+        }
+      ]
+    }
+  }
+}

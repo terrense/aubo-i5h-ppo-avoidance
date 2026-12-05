@@ -1,0 +1,446 @@
+{
+  "task": "i5h_reach_only_v1",
+  "simulation_only": true,
+  "upstream_commit": "cbc94865cfc39563bccce768dcc931120321677c",
+  "dynamics": "i5h_nominal_urdf_with_simulated_servo",
+  "official_urdf_sha256": "83d1c61c765e66c9247245b9b016be37ac8c63850c72d7a9681dc497d22a4d80",
+  "mujoco_version": "3.3.7",
+  "joint_order": [
+    "shoulder_joint",
+    "upperArm_joint",
+    "foreArm_joint",
+    "wrist1_joint",
+    "wrist2_joint",
+    "wrist3_joint"
+  ],
+  "home_rad": [
+    0.28,
+    -0.1329326436,
+    1.9373223221,
+    0.5601311677,
+    1.6513752833,
+    0.2232382584
+  ],
+  "home_noise_rad": 0.15,
+  "target_frame": "nominal_urdf_base",
+  "target_site": "wrist3_Link",
+  "home_tcp_xyz_m": [
+    0.5044582677311301,
+    0.026508480741201473,
+    0.25900758478514485
+  ],
+  "goal_uniform_low_xyz_m": [
+    0.41445826773113015,
+    -0.07349151925879853,
+    0.27900758478514487
+  ],
+  "goal_uniform_high_xyz_m": [
+    0.5844582677311301,
+    0.12650848074120147,
+    0.39900758478514486
+  ],
+  "observation": [
+    "joint_rad",
+    "joint_velocity_rad_s",
+    "tcp_xyz_m",
+    "goal_xyz_m",
+    "goal_minus_tcp_xyz_m"
+  ],
+  "observation_dim": 21,
+  "action_dim": 6,
+  "action_semantics": "normalized_joint_velocity_integrated_to_servo_position_reference",
+  "max_joint_speed_rad_s": 1.0,
+  "policy_timestep_s": 0.02,
+  "physics_timestep_s": 0.001,
+  "max_steps": 200,
+  "success": "final distance below success_radius_m",
+  "success_radius_m": 0.02,
+  "reward": "-distance -0.01*squared_action_norm -0.1*limit_hit; +1 on first arrival",
+  "contact_model": {
+    "scene_obstacles": 0,
+    "model_meshes": 7,
+    "plant_contact_response": false,
+    "plant_contacts_observed_every_physics_substep": true,
+    "independent_mesh_check": "nominal nonadjacent robot mesh contact sampled at reset and 50 Hz policy steps"
+  },
+  "episode_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "results": {
+    "random": {
+      "episodes": 6,
+      "success_rate": 0.0,
+      "final_dist_m_median": 0.16515709085675134,
+      "time_to_reach_s_median": null,
+      "path_m_median": 1.7125648783555243,
+      "limit_hit_episodes": 0,
+      "collision_rate": 0.0,
+      "per_episode": [
+        {
+          "success": false,
+          "final_dist_m": 0.09228432604321224,
+          "path_m": 1.3858294627843064,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1000,
+          "start_joints_rad": [
+            0.2864157213925188,
+            -0.10178008949810113,
+            1.9286048612966762,
+            0.4711055504634037,
+            1.6600029909860157,
+            0.13054914242423662
+          ],
+          "goal_xyz_m": [
+            0.4623210195002449,
+            0.07724479117952028,
+            0.3452081979928906
+          ],
+          "initial_dist_m": 0.09665830082273813,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.17703719416166638,
+          "path_m": 1.7707033732154194,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1001,
+          "start_joints_rad": [
+            0.3137784785709853,
+            -0.2782225032539005,
+            1.843629195164579,
+            0.6674981870623375,
+            1.5242348735803442,
+            0.13356533173362722
+          ],
+          "goal_xyz_m": [
+            0.5215754376245515,
+            -0.05377909255460367,
+            0.2972721133263808
+          ],
+          "initial_dist_m": 0.12445413049614117,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.18915314098955593,
+          "path_m": 1.3348818553881416,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1002,
+          "start_joints_rad": [
+            0.2442463478449348,
+            -0.1757758422987159,
+            2.0116060172204575,
+            0.5269787434314736,
+            1.602514639339861,
+            0.2397066172588872
+          ],
+          "goal_xyz_m": [
+            0.4462853960141089,
+            -0.0495610434514228,
+            0.37984956373534495
+          ],
+          "initial_dist_m": 0.18725498884897498,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.23873561303661017,
+          "path_m": 1.6758716815667765,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1003,
+          "start_joints_rad": [
+            0.18632721048059006,
+            -0.20592090053435336,
+            1.9357261202566554,
+            0.6083686349452556,
+            1.727009141802823,
+            0.290167618841903
+          ],
+          "goal_xyz_m": [
+            0.47233259164682373,
+            0.04601659844083271,
+            0.3954768382865936
+          ],
+          "initial_dist_m": 0.18135762611919207,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.15327698755183627,
+          "path_m": 1.7492580751442721,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1004,
+          "start_joints_rad": [
+            0.13026413582221455,
+            -0.24388724996171057,
+            1.8288655316895774,
+            0.5243275587841713,
+            1.6875774247573962,
+            0.32436608877479556
+          ],
+          "goal_xyz_m": [
+            0.43579196554125754,
+            0.03860381422888991,
+            0.3119175337782816
+          ],
+          "initial_dist_m": 0.14828946453276423,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": false,
+          "final_dist_m": 0.0863507786270358,
+          "path_m": 1.8524064619306013,
+          "time_to_reach_s": null,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1005,
+          "start_joints_rad": [
+            0.15466575192036816,
+            -0.0037640308834189506,
+            1.873507530610331,
+            0.6016985822861496,
+            1.7518131006632258,
+            0.3662548594359121
+          ],
+          "goal_xyz_m": [
+            0.44203816742645696,
+            0.025869411696943803,
+            0.3650268409853325
+          ],
+          "initial_dist_m": 0.07652870243021222,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        }
+      ]
+    },
+    "dls_ik": {
+      "episodes": 6,
+      "success_rate": 1.0,
+      "final_dist_m_median": 7.584854536153071e-07,
+      "time_to_reach_s_median": 0.64,
+      "path_m_median": 0.13774560350386655,
+      "limit_hit_episodes": 0,
+      "collision_rate": 0.0,
+      "per_episode": [
+        {
+          "success": true,
+          "final_dist_m": 5.028993796464803e-07,
+          "path_m": 0.09760655247972518,
+          "time_to_reach_s": 0.52,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1000,
+          "start_joints_rad": [
+            0.2864157213925188,
+            -0.10178008949810113,
+            1.9286048612966762,
+            0.4711055504634037,
+            1.6600029909860157,
+            0.13054914242423662
+          ],
+          "goal_xyz_m": [
+            0.4623210195002449,
+            0.07724479117952028,
+            0.3452081979928906
+          ],
+          "initial_dist_m": 0.09665830082273813,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": true,
+          "final_dist_m": 6.385676733052046e-07,
+          "path_m": 0.12562597440560266,
+          "time_to_reach_s": 0.6,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1001,
+          "start_joints_rad": [
+            0.3137784785709853,
+            -0.2782225032539005,
+            1.843629195164579,
+            0.6674981870623375,
+            1.5242348735803442,
+            0.13356533173362722
+          ],
+          "goal_xyz_m": [
+            0.5215754376245515,
+            -0.05377909255460367,
+            0.2972721133263808
+          ],
+          "initial_dist_m": 0.12445413049614117,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": true,
+          "final_dist_m": 9.638202491781912e-07,
+          "path_m": 0.18917880418132077,
+          "time_to_reach_s": 0.74,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1002,
+          "start_joints_rad": [
+            0.2442463478449348,
+            -0.1757758422987159,
+            2.0116060172204575,
+            0.5269787434314736,
+            1.602514639339861,
+            0.2397066172588872
+          ],
+          "goal_xyz_m": [
+            0.4462853960141089,
+            -0.0495610434514228,
+            0.37984956373534495
+          ],
+          "initial_dist_m": 0.18725498884897498,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": true,
+          "final_dist_m": 9.238866784134831e-07,
+          "path_m": 0.18354385178452567,
+          "time_to_reach_s": 0.72,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1003,
+          "start_joints_rad": [
+            0.18632721048059006,
+            -0.20592090053435336,
+            1.9357261202566554,
+            0.6083686349452556,
+            1.727009141802823,
+            0.290167618841903
+          ],
+          "goal_xyz_m": [
+            0.47233259164682373,
+            0.04601659844083271,
+            0.3954768382865936
+          ],
+          "initial_dist_m": 0.18135762611919207,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": true,
+          "final_dist_m": 8.784032339254095e-07,
+          "path_m": 0.14986523260213047,
+          "time_to_reach_s": 0.68,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1004,
+          "start_joints_rad": [
+            0.13026413582221455,
+            -0.24388724996171057,
+            1.8288655316895774,
+            0.5243275587841713,
+            1.6875774247573962,
+            0.32436608877479556
+          ],
+          "goal_xyz_m": [
+            0.43579196554125754,
+            0.03860381422888991,
+            0.3119175337782816
+          ],
+          "initial_dist_m": 0.14828946453276423,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        },
+        {
+          "success": true,
+          "final_dist_m": 4.4959088847726874e-07,
+          "path_m": 0.07688617865052258,
+          "time_to_reach_s": 0.46,
+          "limit_hit_steps": 0,
+          "collision": false,
+          "min_clearance_m": null,
+          "seed": 1005,
+          "start_joints_rad": [
+            0.15466575192036816,
+            -0.0037640308834189506,
+            1.873507530610331,
+            0.6016985822861496,
+            1.7518131006632258,
+            0.3662548594359121
+          ],
+          "goal_xyz_m": [
+            0.44203816742645696,
+            0.025869411696943803,
+            0.3650268409853325
+          ],
+          "initial_dist_m": 0.07652870243021222,
+          "executed_steps": 200,
+          "plant_max_contact_points": 0,
+          "mesh_checked_poses": 201,
+          "mesh_nonadjacent_contact_poses": 0,
+          "mesh_nonadjacent_contact_pairs": []
+        }
+      ]
+    }
+  }
+}

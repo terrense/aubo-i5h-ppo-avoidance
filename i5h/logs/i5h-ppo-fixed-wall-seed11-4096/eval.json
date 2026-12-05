@@ -1,0 +1,81 @@
+{
+  "episodes": 3,
+  "success_rate": 0.0,
+  "final_dist_m_median": 0.6792515595344728,
+  "time_to_reach_s_median": null,
+  "path_m_median": 1.0025633884073903,
+  "limit_hit_episodes": 0,
+  "collision_rate": 0.3333333333333333,
+  "per_episode": [
+    {
+      "success": false,
+      "final_dist_m": 0.6792515595344728,
+      "path_m": 1.0025633884073903,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.051362842131574105
+    },
+    {
+      "success": false,
+      "final_dist_m": 0.6792515595344728,
+      "path_m": 1.0025633884073903,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.051362842131574105
+    },
+    {
+      "success": false,
+      "final_dist_m": 0.6974773147155114,
+      "path_m": 0.3431030938542064,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": true,
+      "min_clearance_m": -0.00023738447542213936
+    }
+  ],
+  "started_at": "2026-12-05T13:27:43+08:00",
+  "scope": "i5h fixed-wall MuJoCo only",
+  "plant": "nominal URDF with simulated actuators",
+  "versions": {
+    "mujoco": "3.3.7",
+    "sb3": "2.4.1",
+    "gymnasium": "1.0.0",
+    "torch": "2.5.1+cpu"
+  },
+  "training_seed": 11,
+  "eval_seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "timesteps_requested": 4096,
+  "n_envs": 1,
+  "rollout_steps": 1024,
+  "batch_size": 512,
+  "observation_dim": 22,
+  "action_dim": 6,
+  "control_dt_s": 0.02,
+  "success_radius_m": 0.02,
+  "adapter_sha256": "b889837c8903842eaec965c4dccd54b63106ba62980661c7be5615574793c48f",
+  "timesteps_trained": 4096,
+  "train_wall_s": 14.804,
+  "checkpoint_readback": true,
+  "ppo_options": {
+    "n_steps": 1024,
+    "batch_size": 512,
+    "n_epochs": 10,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "policy_kwargs": {
+      "net_arch": [
+        256,
+        256
+      ]
+    }
+  }
+}
