@@ -1,34 +1,6 @@
-# third-party sources are fetched at a pinned commit (third_party/MANIFEST.yaml)
-third_party/*/
-!third_party/MANIFEST.yaml
-
-# ---------------------------------------------------------------------------------------
-# The DATA IS PART OF THE RECORD AND IS COMMITTED.
-#
-# The experiment results, the trained policies, the training curves, the dynamics-identification
-# data and the real-robot evidence all live under data/ and are tracked, so that the analysis
-# can be audited from the repository alone (the owner's instruction, 2026-11-06: nothing here
-# needs to be blocked). The curated subset of the robot evidence is mirrored under
-# docs/evidence/ for convenience - the two are the same data, not two different claims.
-#
-# What stays out are caches and build artefacts only.
-# ---------------------------------------------------------------------------------------
+.i5h-pdf-*/
+.venv/
 __pycache__/
 *.pyc
-.pytest_cache/
-build/
-install/
-log/
-logs/
-*.tmp
-
-# the owner's remote compute infrastructure (SSH target, remote paths) - never committed
-scripts/remote/remote_config.local.sh
-
-# the language model key for the agent line (the harness reads it from the ENVIRONMENT at run
-# time; this file only makes it convenient, and it must never be committed)
-scripts/agent/*.local.sh
-
-# the paper's HTML is an intermediate of the PDF build (paper/build_pdf.sh); the PDF itself is
-# committed, the HTML is not
-paper/manuscript.html
+models/
+logs/reproduce-*/

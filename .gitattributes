@@ -1,5 +1,6 @@
-* text=auto eol=lf
-*.STL binary
+logs/** -text
 *.png binary
-*.ps1 text eol=crlf
-*.bat text eol=crlf
+*.pdf binary
+*.zip binary
+*.pkl binary
+*.db3 binary
