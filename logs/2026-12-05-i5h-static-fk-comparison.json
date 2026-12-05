@@ -1,0 +1,132 @@
+{
+  "scope": "Offline static comparison using two controller TCP reference poses and a synchronized ROS joint log",
+  "inputs": {
+    "controller_tcp_and_joint": "logs/2026-12-05-i5h-stationary-reference.json",
+    "controller_tcp_and_joint_sha256": "b523811b2f8e1df7d5522793fee49abe07df97a4138ea536cfb20888d667d006",
+    "verified_robot_joint_log": "logs/2026-12-05-i5h-d435i-sync-01/robot/capture/i5h.jsonl",
+    "verified_robot_joint_log_sha256": "192e078b191a03fe30137d27d09b6a1e13d06cf8a7ff80731607b27578578b1e",
+    "urdf_source": "https://raw.githubusercontent.com/AuboRobot/aubo_description/47fa5e02fa873f27f7e812d31f31e3f4cf5e56b1/urdf/aubo_i5H.urdf",
+    "urdf_sha256": "83d1c61c765e66c9247245b9b016be37ac8c63850c72d7a9681dc497d22a4d80",
+    "mujoco_version": "3.3.7",
+    "second_controller_tcp_and_joint": "logs/2026-12-05-i5h-current-static-tcp.json",
+    "second_controller_tcp_and_joint_sha256": "2bce8d8ecaeb822c4abc006aa12205bebb2c556e2b6f6c23b233e264d5b8b526"
+  },
+  "frames": {
+    "urdf_world_equals_nominal_base_link": true,
+    "nominal_policy_point": "wrist3_Link",
+    "controller_observation": "RobotState.getTcpPose() [x, y, z, rx, ry, rz], defined in controller base",
+    "controller_active_tcp_offset_m_rad": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "physical_frame_registration_measured": false
+  },
+  "joint_order": [
+    "shoulder_joint",
+    "upperArm_joint",
+    "foreArm_joint",
+    "wrist1_joint",
+    "wrist2_joint",
+    "wrist3_joint"
+  ],
+  "static_paired_pose": {
+    "samples": 20,
+    "controller_median_q_deg": [
+      10.263260568194546,
+      -7.616479435654417,
+      111.00039261114242,
+      32.09315188119169,
+      94.61683412634468,
+      12.790610032845539
+    ],
+    "controller_median_tcp_xyz_m": [
+      0.5043744141462516,
+      -0.02471875991459313,
+      0.25904487732584736
+    ],
+    "nominal_median_wrist_xyz_m": [
+      0.5045633948000644,
+      -0.024425889153688603,
+      0.2590075848131609
+    ],
+    "median_positional_difference_xyz_mm": [
+      0.18898065381278695,
+      0.2928707609045275,
+      -0.037292512686470936
+    ],
+    "median_positional_error_mm": 0.3505391584556224,
+    "maximum_positional_error_mm": 0.3505393100047875,
+    "median_rotation_difference_deg_assuming_sdk_zyx": 0.06295250767291116,
+    "max_joint_span_deg": 7.734912497012161e-05
+  },
+  "static_second_paired_pose": {
+    "samples": 20,
+    "controller_median_q_deg": [
+      4.0636719749177124e-05,
+      -14.99998699068425,
+      99.99994719558049,
+      24.999951006613106,
+      89.99994370193068,
+      -6.585408149496197e-08
+    ],
+    "controller_median_tcp_xyz_m": [
+      0.5486399911945329,
+      -0.12177038886824411,
+      0.2632275348230569
+    ],
+    "nominal_median_wrist_xyz_m": [
+      0.5488701051423419,
+      -0.12149970308004317,
+      0.2631937162122122
+    ],
+    "median_positional_difference_xyz_mm": [
+      0.23011394780902972,
+      0.2706857882009417,
+      -0.033818610844671415
+    ],
+    "median_positional_error_mm": 0.3568850281949149,
+    "maximum_positional_error_mm": 0.3568850281969248,
+    "median_rotation_difference_deg_assuming_sdk_zyx": 0.05904714731176593,
+    "max_joint_span_deg": 7.735148514525075e-05,
+    "median_q_minus_synchronized_ros_q_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_abs_median_q_minus_synchronized_ros_q_deg": 0.0,
+    "nominal_wrist_delta_from_synchronized_ros_pose_mm": 0.0
+  },
+  "synchronized_ros_joint_pose": {
+    "samples": 80,
+    "median_q_deg": [
+      4.0636719749177124e-05,
+      -14.99998699068425,
+      99.99994719558049,
+      24.999951006613106,
+      89.99994370193068,
+      -6.585408149496197e-08
+    ],
+    "max_joint_span_deg": 7.735387246959466e-05,
+    "median_q_minus_prior_median_q_deg": [
+      -10.263219931474797,
+      -7.383507555029832,
+      -11.000445415561918,
+      -7.0932008745785815,
+      -4.6168904244140165,
+      -12.79061009869962
+    ],
+    "nominal_wrist_at_median_q_xyz_m": [
+      0.5488701051423419,
+      -0.12149970308004317,
+      0.2631937162122122
+    ],
+    "nominal_wrist_change_from_prior_mm": 106.78920183077084
+  }
+}

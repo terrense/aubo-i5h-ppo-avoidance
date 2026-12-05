@@ -1,0 +1,4 @@
+完成 fixed 的经典控制与已知路标对照
+完成 random_id 的经典控制与已知路标对照
+完成 paired_ood 的经典控制与已知路标对照
+报告：outputs/AUBO-LeRobot/logs/i5h-ppo-full-study-v1/classical-and-oracle-baselines.json

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source": "robot",
+  "started_at": "2026-12-05T19:53:53+08:00",
+  "ros_distro": "humble",
+  "clock": "header",
+  "requested_duration_s": 8.0,
+  "interrupted": false,
+  "rosbag": "rosbag",
+  "failure": null,
+  "arms": {
+    "i5h": {
+      "topic": "/aubo/i5h/joint_states",
+      "joint_names": [
+        "shoulder_joint",
+        "upperArm_joint",
+        "foreArm_joint",
+        "wrist1_joint",
+        "wrist2_joint",
+        "wrist3_joint"
+      ],
+      "samples": 80,
+      "observed_hz": 10.0,
+      "observed_span_s": 7.900018,
+      "max_gap_ms": 103.018,
+      "joint_position_span_deg": [
+        0.0,
+        6.5e-05,
+        6.5e-05,
+        0.0,
+        7.7e-05,
+        7.7e-05
+      ],
+      "rejected": {},
+      "publishers_max": 1
+    }
+  },
+  "alignment": null
+}

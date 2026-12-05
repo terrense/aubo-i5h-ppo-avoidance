@@ -1,0 +1,190 @@
+{
+  "episodes": 12,
+  "success_rate": 0.0,
+  "final_dist_m_median": 1.1452850426961187,
+  "time_to_reach_s_median": null,
+  "path_m_median": 1.8157405360592789,
+  "limit_hit_episodes": 0,
+  "collision_rate": 0.0,
+  "per_episode": [
+    {
+      "success": false,
+      "final_dist_m": 0.5990633598762639,
+      "path_m": 0.9399155465879037,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.051362842131574105
+    },
+    {
+      "success": false,
+      "final_dist_m": 0.5990633598762639,
+      "path_m": 0.9399155465879037,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.051362842131574105
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    },
+    {
+      "success": false,
+      "final_dist_m": 1.1452850426961187,
+      "path_m": 1.8157405360592789,
+      "time_to_reach_s": null,
+      "limit_hit_steps": 0,
+      "collision": false,
+      "min_clearance_m": 0.015813395828638777
+    }
+  ],
+  "started_at": "2026-12-05T19:12:36+08:00",
+  "scope": "i5h fixed-wall MuJoCo only",
+  "plant": "i5h_nominal_urdf_with_simulated_servo",
+  "upstream_reference_commit": "cbc94865cfc39563bccce768dcc931120321677c",
+  "scene": "i5h_fixed_wall_v1",
+  "wall_center_m": [
+    0.46,
+    0.0,
+    0.19
+  ],
+  "wall_size_m": [
+    0.24,
+    0.04,
+    0.38
+  ],
+  "joint_reset_noise_deg": 0.0,
+  "official_urdf_sha256": "83d1c61c765e66c9247245b9b016be37ac8c63850c72d7a9681dc497d22a4d80",
+  "versions": {
+    "mujoco": "3.3.7",
+    "sb3": "2.4.1",
+    "gymnasium": "1.0.0",
+    "torch": "2.5.1+cpu"
+  },
+  "training_seed": 11,
+  "eval_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011
+  ],
+  "timesteps_requested": 65536,
+  "n_envs": 1,
+  "rollout_steps": 1024,
+  "batch_size": 512,
+  "observation_dim": 22,
+  "action_dim": 6,
+  "control_dt_s": 0.02,
+  "success_radius_m": 0.02,
+  "imitate_detour_epochs": 0,
+  "adapter_sha256": "6193b14d94309549df016bb53626cc5e70be9f14dd131e392400a346e0b85136",
+  "training_task": "wall",
+  "evaluation_tasks": [
+    "wall"
+  ],
+  "timesteps_trained": 65536,
+  "train_wall_s": 319.249,
+  "checkpoint_readback": true,
+  "ppo_options": {
+    "n_steps": 1024,
+    "batch_size": 512,
+    "n_epochs": 10,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "policy_kwargs": {
+      "net_arch": [
+        256,
+        256
+      ]
+    }
+  }
+}
